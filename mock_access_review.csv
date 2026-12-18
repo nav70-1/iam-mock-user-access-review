@@ -1,0 +1,9 @@
+Employee ID,Employee Name,Department,Job Role,Current Access,Required Access (By Role),Account Status,Issue Found,Risk Level
+EMP-101,Aman Sharma,Finance,Junior Accountant,"Tally, ERP Read/Write, Finance Drive","Tally, ERP Read/Write, Finance Drive",Active,None,Low
+EMP-102,Priya Verma,HR,HR Executive,"Workday, HR Drive, ERP Admin","Workday, HR Drive",Active,Mover / Privilege Creep: Retained ERP Admin access from previous Finance role,High
+EMP-103,Rohit Kumar,Sales,Sales Rep,"CRM, Email, Payroll Viewer","CRM, Email",Active,Excessive Access: Sales role does not require Payroll visibility,Medium
+EMP-104,Simran Kaur,IT,System Admin,"Active Directory, Entra ID, AWS","Active Directory, Entra ID, AWS",Active,None,Low
+EMP-105,Karan Gill,Marketing,Ex-Executive,"CRM, Social Media Tools, Email",None (Terminated),Active,Leaver: Account remained active 2 months post-termination,Critical
+EMP-106,Shared-IT01,IT,Shared Admin,"Domain Admin, Server RDP",Individual Named Admin,Active,Shared Account: No individual owner or accountability trail,High
+EMP-107,Neha Joshi,Finance,Senior Analyst,"Tally, ERP Read/Write, Vendor Approval","Tally, ERP Read/Write",Active,SoD Conflict: User holds both vendor creation and payment approval rights,Critical
+EMP-108,Arjun Mehta,Engineering,Developer,"GitHub, Jira, Dev Server","GitHub, Jira, Dev Server",Active,None,Low
